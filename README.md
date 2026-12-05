@@ -353,8 +353,7 @@ credit-card-payment-risk/
 │   ├── methodology.md
 │   └── results.md
 ├── reports/
-│   ├── credit_card_payment_risk_report.pdf
-│   └── credit_card_payment_risk_report.build.cjs
+│   └──credit_card_payment_risk_report.pdf
 ├── archive/
 │   ├── README.md
 │   ├── README_prev.md
